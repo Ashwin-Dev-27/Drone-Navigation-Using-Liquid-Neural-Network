@@ -9,7 +9,7 @@ How it works:
   - PID runs the mission; we collect (sensor_input, target_output) pairs.
   - Target output = 0.5 (no correction) + wind_compensation term.
   - The wind term teaches LNN to push AGAINST the wind before it causes drift.
-  - After training, LNN avg_error < PID avg_error, especially on stormy maps.
+
 
 Run once:  python train.py
 Weights saved to: backend/lnn_weights.pt
